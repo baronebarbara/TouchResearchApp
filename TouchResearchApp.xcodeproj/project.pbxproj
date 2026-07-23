@@ -1,0 +1,574 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		85242A722F5B6BAD00603E1E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 85242A532F5B6BAB00603E1E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 85242A5A2F5B6BAB00603E1E;
+			remoteInfo = TouchResearchApp;
+		};
+		85242A7C2F5B6BAD00603E1E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 85242A532F5B6BAB00603E1E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 85242A5A2F5B6BAB00603E1E;
+			remoteInfo = TouchResearchApp;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		85242A5B2F5B6BAB00603E1E /* TouchResearchApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TouchResearchApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		85242A712F5B6BAD00603E1E /* TouchResearchAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TouchResearchAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		85242A7B2F5B6BAD00603E1E /* TouchResearchAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TouchResearchAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		85242A832F5B6BAD00603E1E /* Exceptions for "TouchResearchApp" folder in "TouchResearchApp" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 85242A5A2F5B6BAB00603E1E /* TouchResearchApp */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		85242A5D2F5B6BAB00603E1E /* TouchResearchApp */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				85242A832F5B6BAD00603E1E /* Exceptions for "TouchResearchApp" folder in "TouchResearchApp" target */,
+			);
+			path = TouchResearchApp;
+			sourceTree = "<group>";
+		};
+		85242A742F5B6BAD00603E1E /* TouchResearchAppTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = TouchResearchAppTests;
+			sourceTree = "<group>";
+		};
+		85242A7E2F5B6BAD00603E1E /* TouchResearchAppUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = TouchResearchAppUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		85242A582F5B6BAB00603E1E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		85242A6E2F5B6BAD00603E1E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		85242A782F5B6BAD00603E1E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		85242A522F5B6BAB00603E1E = {
+			isa = PBXGroup;
+			children = (
+				85242A5D2F5B6BAB00603E1E /* TouchResearchApp */,
+				85242A742F5B6BAD00603E1E /* TouchResearchAppTests */,
+				85242A7E2F5B6BAD00603E1E /* TouchResearchAppUITests */,
+				85242A5C2F5B6BAB00603E1E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		85242A5C2F5B6BAB00603E1E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				85242A5B2F5B6BAB00603E1E /* TouchResearchApp.app */,
+				85242A712F5B6BAD00603E1E /* TouchResearchAppTests.xctest */,
+				85242A7B2F5B6BAD00603E1E /* TouchResearchAppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		85242A5A2F5B6BAB00603E1E /* TouchResearchApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 85242A842F5B6BAD00603E1E /* Build configuration list for PBXNativeTarget "TouchResearchApp" */;
+			buildPhases = (
+				85242A572F5B6BAB00603E1E /* Sources */,
+				85242A582F5B6BAB00603E1E /* Frameworks */,
+				85242A592F5B6BAB00603E1E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				85242A5D2F5B6BAB00603E1E /* TouchResearchApp */,
+			);
+			name = TouchResearchApp;
+			packageProductDependencies = (
+			);
+			productName = TouchResearchApp;
+			productReference = 85242A5B2F5B6BAB00603E1E /* TouchResearchApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		85242A702F5B6BAD00603E1E /* TouchResearchAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 85242A892F5B6BAD00603E1E /* Build configuration list for PBXNativeTarget "TouchResearchAppTests" */;
+			buildPhases = (
+				85242A6D2F5B6BAD00603E1E /* Sources */,
+				85242A6E2F5B6BAD00603E1E /* Frameworks */,
+				85242A6F2F5B6BAD00603E1E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				85242A732F5B6BAD00603E1E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				85242A742F5B6BAD00603E1E /* TouchResearchAppTests */,
+			);
+			name = TouchResearchAppTests;
+			packageProductDependencies = (
+			);
+			productName = TouchResearchAppTests;
+			productReference = 85242A712F5B6BAD00603E1E /* TouchResearchAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		85242A7A2F5B6BAD00603E1E /* TouchResearchAppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 85242A8C2F5B6BAD00603E1E /* Build configuration list for PBXNativeTarget "TouchResearchAppUITests" */;
+			buildPhases = (
+				85242A772F5B6BAD00603E1E /* Sources */,
+				85242A782F5B6BAD00603E1E /* Frameworks */,
+				85242A792F5B6BAD00603E1E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				85242A7D2F5B6BAD00603E1E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				85242A7E2F5B6BAD00603E1E /* TouchResearchAppUITests */,
+			);
+			name = TouchResearchAppUITests;
+			packageProductDependencies = (
+			);
+			productName = TouchResearchAppUITests;
+			productReference = 85242A7B2F5B6BAD00603E1E /* TouchResearchAppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		85242A532F5B6BAB00603E1E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					85242A5A2F5B6BAB00603E1E = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					85242A702F5B6BAD00603E1E = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 85242A5A2F5B6BAB00603E1E;
+					};
+					85242A7A2F5B6BAD00603E1E = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 85242A5A2F5B6BAB00603E1E;
+					};
+				};
+			};
+			buildConfigurationList = 85242A562F5B6BAB00603E1E /* Build configuration list for PBXProject "TouchResearchApp" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 85242A522F5B6BAB00603E1E;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 85242A5C2F5B6BAB00603E1E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				85242A5A2F5B6BAB00603E1E /* TouchResearchApp */,
+				85242A702F5B6BAD00603E1E /* TouchResearchAppTests */,
+				85242A7A2F5B6BAD00603E1E /* TouchResearchAppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		85242A592F5B6BAB00603E1E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		85242A6F2F5B6BAD00603E1E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		85242A792F5B6BAD00603E1E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		85242A572F5B6BAB00603E1E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		85242A6D2F5B6BAD00603E1E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		85242A772F5B6BAD00603E1E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		85242A732F5B6BAD00603E1E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 85242A5A2F5B6BAB00603E1E /* TouchResearchApp */;
+			targetProxy = 85242A722F5B6BAD00603E1E /* PBXContainerItemProxy */;
+		};
+		85242A7D2F5B6BAD00603E1E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 85242A5A2F5B6BAB00603E1E /* TouchResearchApp */;
+			targetProxy = 85242A7C2F5B6BAD00603E1E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		85242A852F5B6BAD00603E1E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BHQN2ZAK75;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TouchResearchApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.touchresearch.TouchResearchApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		85242A862F5B6BAD00603E1E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BHQN2ZAK75;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TouchResearchApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.touchresearch.TouchResearchApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		85242A872F5B6BAD00603E1E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		85242A882F5B6BAD00603E1E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		85242A8A2F5B6BAD00603E1E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J3TQ7M5BL8;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.touchresearch.TouchResearchAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TouchResearchApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TouchResearchApp";
+			};
+			name = Debug;
+		};
+		85242A8B2F5B6BAD00603E1E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J3TQ7M5BL8;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.touchresearch.TouchResearchAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TouchResearchApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TouchResearchApp";
+			};
+			name = Release;
+		};
+		85242A8D2F5B6BAD00603E1E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J3TQ7M5BL8;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.touchresearch.TouchResearchAppUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TouchResearchApp;
+			};
+			name = Debug;
+		};
+		85242A8E2F5B6BAD00603E1E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J3TQ7M5BL8;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.touchresearch.TouchResearchAppUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TouchResearchApp;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		85242A562F5B6BAB00603E1E /* Build configuration list for PBXProject "TouchResearchApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				85242A872F5B6BAD00603E1E /* Debug */,
+				85242A882F5B6BAD00603E1E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		85242A842F5B6BAD00603E1E /* Build configuration list for PBXNativeTarget "TouchResearchApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				85242A852F5B6BAD00603E1E /* Debug */,
+				85242A862F5B6BAD00603E1E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		85242A892F5B6BAD00603E1E /* Build configuration list for PBXNativeTarget "TouchResearchAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				85242A8A2F5B6BAD00603E1E /* Debug */,
+				85242A8B2F5B6BAD00603E1E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		85242A8C2F5B6BAD00603E1E /* Build configuration list for PBXNativeTarget "TouchResearchAppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				85242A8D2F5B6BAD00603E1E /* Debug */,
+				85242A8E2F5B6BAD00603E1E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 85242A532F5B6BAB00603E1E /* Project object */;
+}
